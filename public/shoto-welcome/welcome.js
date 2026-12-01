@@ -1,8 +1,14 @@
-const loginButton = document.querySelector('.login')
-const loginDialog = document.querySelector('#login-info')
+function postToJevuNative(message) {
+  if (window.self !== window.top) return
 
-loginButton.addEventListener('click', () => {
-  loginDialog.showModal()
+  const directBridge = window.jevuStart
+  const bridge = typeof directBridge?.postMessage === 'function'
+    ? directBridge
+    : window.webkit?.messageHandlers?.jevuStart
+
+  if (typeof bridge?.postMessage === 'function') bridge.postMessage(message)
+}
+
+document.querySelector('.login')?.addEventListener('click', () => {
+  postToJevuNative('start')
 })
-
-loginButton.hidden = false

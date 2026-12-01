@@ -109,29 +109,6 @@ button { font: inherit; color: inherit; }
   transform: translateX(-50%);
 }
 
-dialog {
-  width: min(320px, calc(100% - 36px));
-  padding: 22px;
-  border: 1px solid #704e9f;
-  border-radius: 16px;
-  background: #211a2e;
-  color: #fff;
-  text-align: left;
-}
-
-dialog::backdrop { background: #0b0911c7; }
-dialog h2 { font-size: 20px; }
-dialog p { margin-top: 10px; color: #dfd7e7; line-height: 1.45; }
-dialog form { margin-top: 18px; text-align: right; }
-dialog button {
-  min-height: 44px;
-  padding-inline: 18px;
-  border: 0;
-  border-radius: 8px;
-  background: #a76eff;
-  cursor: pointer;
-}
-
 @media (max-height: 720px) {
   .welcome { grid-template-rows: auto minmax(calc(20 * var(--v)), 1fr) auto; }
 }
