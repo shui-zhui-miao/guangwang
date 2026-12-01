@@ -98,17 +98,6 @@ button { font: inherit; color: inherit; }
 .login:active { background: #975be9; }
 :where(button, a):focus-visible { outline: 2px solid #dbbcff; outline-offset: 3px; }
 
-.home-indicator {
-  position: absolute;
-  bottom: calc(9 * var(--u));
-  left: 50%;
-  width: calc(134 * var(--u));
-  height: calc(5 * var(--u));
-  border-radius: 999px;
-  background: #fff;
-  transform: translateX(-50%);
-}
-
 @media (max-height: 720px) {
   .welcome { grid-template-rows: auto minmax(calc(20 * var(--v)), 1fr) auto; }
 }
