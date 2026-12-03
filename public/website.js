@@ -26,7 +26,7 @@ document.querySelectorAll('.store-badge').forEach((button) => {
       return
     }
 
-    message.textContent = `Shoto’s ${button.dataset.store} link will appear here when it’s available.`
+    message.textContent = `Vueyo’s ${button.dataset.store} link will appear here when it’s available.`
     notice.showModal()
   })
 })

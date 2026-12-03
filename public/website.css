@@ -85,7 +85,6 @@ button { color: inherit; font: inherit; }
 }
 
 .brand-mark {
-  position: relative;
   display: block;
   width: 34px;
   height: 34px;
@@ -94,14 +93,7 @@ button { color: inherit; font: inherit; }
   background: #6747c7;
 }
 
-.brand-mark img {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: 83px;
-  max-width: none;
-  transform: translate(-50%, -50%);
-}
+.brand-mark img { width: 100%; }
 
 .button {
   display: inline-flex;

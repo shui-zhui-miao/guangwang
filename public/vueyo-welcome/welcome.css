@@ -6,6 +6,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: Ribeye;
+  src: url('../assets/website/ribeye.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   font-family: Roboto, Arial, sans-serif;
@@ -54,15 +62,16 @@ button { font: inherit; color: inherit; }
 
 .photo-cards span {
   position: absolute;
-  top: 81.6%;
-  left: 32.25%;
-  width: 34.69%;
-  aspect-ratio: 248 / 64;
+  top: 80.5%;
+  left: 50%;
+  color: #111;
+  font: 400 calc(28 * var(--art-unit)) / 1 Ribeye, Georgia, serif;
+  white-space: nowrap;
+  transform: translateX(-50%);
 }
 
 .orb { background: url('orb.png') center top / 100% auto no-repeat; }
 .photo-cards { background: url('photo-cards.png') center / contain no-repeat; }
-.photo-cards span { background: url('wordmark.png') center / contain no-repeat; }
 
 .features { width: min(85%, 360px); margin-inline: auto; }
 .feature + .feature { margin-top: calc(43 * var(--v)); }
