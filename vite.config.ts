@@ -1,6 +1,7 @@
 /// <reference types="vitest" />
 
 import path from 'node:path'
+import type { Connect } from 'vite'
 import { defineConfig } from 'vite'
 import Vue from '@vitejs/plugin-vue'
 import Pages from 'vite-plugin-pages'
@@ -9,13 +10,43 @@ import AutoImport from 'unplugin-auto-import/vite'
 import UnoCSS from 'unocss/vite'
 import VueMacros from 'unplugin-vue-macros/vite'
 
+const pageEntries = new Map([
+  ['/', '/index.html'],
+  ['/privacy', '/privacy/index.html'],
+  ['/terms', '/terms/index.html'],
+  ['/users', '/terms/index.html'],
+  ['/eula', '/eula/index.html'],
+  ['/child-safety', '/policies.html'],
+])
+const servePageEntry: Connect.NextHandleFunction = (request, _response, next) => {
+  const pathname = request.url?.split('?', 1)[0].replace(/\/$/, '') || '/'
+  const entry = pageEntries.get(pathname)
+  if (entry)
+    request.url = entry
+  next()
+}
+
 export default defineConfig({
+  build: {
+    rollupOptions: {
+      input: path.resolve(__dirname, 'policies.html'),
+    },
+  },
   resolve: {
     alias: {
       '~/': `${path.resolve(__dirname, 'src')}/`,
     },
   },
   plugins: [
+    {
+      name: 'page-entries',
+      configureServer(server) {
+        server.middlewares.use(servePageEntry)
+      },
+      configurePreviewServer(server) {
+        server.middlewares.use(servePageEntry)
+      },
+    },
     VueMacros({
       defineOptions: false,
       defineModels: false,
