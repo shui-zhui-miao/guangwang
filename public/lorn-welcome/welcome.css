@@ -1,0 +1,92 @@
+@font-face {
+  font-family: Raleway;
+  src: url('./raleway.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  touch-action: pan-y;
+}
+
+body {
+  margin: 0;
+  background: #f2f2f2;
+  color: #000;
+  font-family: Raleway, Arial, sans-serif;
+}
+
+.welcome {
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 430px);
+  min-height: 100vh;
+  min-height: 100svh;
+  margin-inline: auto;
+  padding: max(clamp(52px, 9.35svh, 76px), env(safe-area-inset-top)) 24px
+    max(clamp(32px, 10.6svh, 86px), env(safe-area-inset-bottom));
+  background: #fff url('./background.png') center top / 100% auto no-repeat;
+}
+
+.brand {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 30px;
+}
+
+.camping-map {
+  display: block;
+  width: 214px;
+  max-width: 100%;
+  height: auto;
+  margin: 16px auto 43px;
+}
+
+.welcome-copy {
+  display: grid;
+  gap: 19px;
+  width: 100%;
+  max-width: 312px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.welcome-copy h2 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 24px;
+}
+
+.welcome-copy p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.start-button {
+  align-self: center;
+  width: 198px;
+  max-width: 100%;
+  min-height: 54px;
+  margin-top: auto;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 999px;
+  background: #000;
+  color: #fff;
+  font: 700 20px / 1.2 Raleway, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.start-button:focus-visible {
+  outline: 2px solid #6039cb;
+  outline-offset: 4px;
+}
