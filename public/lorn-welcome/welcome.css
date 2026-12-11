@@ -10,6 +10,11 @@
   box-sizing: border-box;
 }
 
+html, body {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
 html {
   touch-action: pan-y;
 }
@@ -25,8 +30,8 @@ body {
   display: flex;
   flex-direction: column;
   width: min(100%, 430px);
-  min-height: 100vh;
-  min-height: 100svh;
+  height: 100vh;
+  height: 100dvh;
   margin-inline: auto;
   padding: max(clamp(52px, 9.35svh, 76px), env(safe-area-inset-top)) 24px
     max(clamp(32px, 10.6svh, 86px), env(safe-area-inset-bottom));
@@ -34,10 +39,25 @@ body {
 }
 
 .brand {
+  flex-shrink: 0;
   margin: 0;
   font-size: 24px;
   font-weight: 800;
   line-height: 30px;
+}
+
+.welcome-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  margin-bottom: 12px;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}
+
+.welcome-scroll:focus-visible {
+  outline: 2px solid #6039cb;
+  outline-offset: -2px;
 }
 
 .camping-map {
@@ -73,10 +93,10 @@ body {
 
 .start-button {
   align-self: center;
+  flex-shrink: 0;
   width: 198px;
   max-width: 100%;
   min-height: 54px;
-  margin-top: auto;
   padding: 10px 16px;
   border: 0;
   border-radius: 999px;
