@@ -52,7 +52,12 @@ body {
   margin-bottom: 12px;
   overflow-y: auto;
   overscroll-behavior-y: contain;
+  scrollbar-width: none;
   touch-action: pan-y;
+}
+
+.welcome-scroll::-webkit-scrollbar {
+  display: none;
 }
 
 .welcome-scroll:focus-visible {
