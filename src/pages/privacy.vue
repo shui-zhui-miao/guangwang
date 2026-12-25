@@ -2,7 +2,7 @@
 defineOptions({
   name: 'IndexPage',
 })
-const appName = 'Tangi'
+const appName = 'NovaGo'
 </script>
 
 <template>
