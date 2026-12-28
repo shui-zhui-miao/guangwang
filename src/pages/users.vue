@@ -21,7 +21,7 @@ const sections = [
 <template>
   <div class="legal-page">
     <header class="legal-topbar">
-      <a class="legal-brand" href="/" aria-label="Fulgo home"><span class="legal-brand-mark" aria-hidden="true">✳</span><span>Fulgo</span></a>
+      <a class="legal-brand" href="/" aria-label="Fulgo home"><img class="legal-brand-mark" src="/fulgo-mark.svg" alt=""><span>Fulgo</span></a>
       <nav aria-label="Legal documents"><a href="/privacy">Privacy</a><a class="is-current" href="/users" aria-current="page">User agreement</a></nav>
       <a class="legal-home-link" href="/">Back to Fulgo <span aria-hidden="true">↗</span></a>
     </header>

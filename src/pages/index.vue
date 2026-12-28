@@ -8,12 +8,7 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
   <div class="landing">
     <header class="topbar">
       <a class="brand" href="/" aria-label="Fulgo home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 36 36" fill="none">
-            <path d="M18 4.75c3.2 5.17 4.35 6.31 9.5 9.5-5.15 3.19-6.3 4.33-9.5 9.5-3.19-5.17-4.34-6.31-9.5-9.5 5.16-3.19 6.31-4.33 9.5-9.5Z" fill="currentColor" />
-            <circle cx="27.8" cy="26.8" r="3.2" fill="currentColor" />
-          </svg>
-        </span>
+        <img class="brand-mark" src="/fulgo-mark.svg" alt="">
         <span class="brand-name">Fulgo</span>
         <span class="brand-note">COSPLAY, YOUR WAY</span>
       </a>
@@ -51,24 +46,13 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
           </div>
         </div>
 
-        <div class="hero-art" aria-label="A cosplayer dressed as a playful witch, with a black cat">
-          <div class="art-orbit orbit-one" />
-          <div class="art-orbit orbit-two" />
-          <div class="art-glow" />
-          <div class="art-spark spark-one" aria-hidden="true">✦</div>
-          <div class="art-spark spark-two" aria-hidden="true">✳</div>
-          <figure class="character-card">
-            <img src="/tangi-welcome/character.png" alt="A playful witch in a purple costume with a black cat" width="603" height="603">
+        <div class="hero-art">
+          <div class="portrait-backdrop" aria-hidden="true" />
+          <figure class="portrait-frame">
+            <img src="/fulgo-look-study-v1.png" alt="Cosplay makeup artist with silver lavender hair and graphic lilac eyeliner" width="1254" height="1254">
+            <figcaption class="portrait-label"><span>FULGO STUDIO</span><strong>Look study / 01</strong></figcaption>
           </figure>
-          <div class="floating-card look-card">
-            <span class="floating-icon" aria-hidden="true">✦</span>
-            <span><small>YOUR NEXT LOOK</small><strong>Starts with an idea</strong></span>
-          </div>
-          <div class="floating-card people-card">
-            <span class="people-avatars" aria-hidden="true"><i>F</i><i>✷</i><i>+</i></span>
-            <span><small>GOOD COMPANY</small><strong>Find your people</strong></span>
-          </div>
-          <p class="art-caption"><span>01</span> Make believe, beautifully real.</p>
+          <p class="portrait-caption">COSPLAY &amp; MAKEUP EDITORIAL</p>
         </div>
       </section>
 
@@ -161,8 +145,7 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
 .topbar, .section-wrap, .make-inner, .footer { width: min(100% - 64px, 1200px); margin-inline: auto; }
 .topbar { min-height: 88px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; white-space: nowrap; }
-.brand-mark { width: 35px; height: 35px; display: grid; place-items: center; color: #fff; border-radius: 12px; background: linear-gradient(140deg, #ff5da8, #8d53e9); box-shadow: 0 7px 18px #d97bc13d; }
-.brand-mark svg { width: 25px; height: 25px; }
+.brand-mark { width: 35px; height: 35px; display: block; border-radius: 12px; box-shadow: 0 7px 18px #d97bc13d; }
 .brand-name { font-size: 23px; font-weight: 760; letter-spacing: -1.5px; }
 .brand-note { margin-left: 8px; padding-left: 17px; border-left: 1px solid #e9e1e9; color: #948a98; font-size: 9px; font-weight: 750; letter-spacing: 1.25px; }
 .main-nav { display: flex; align-items: center; gap: 36px; margin-left: auto; margin-right: 24px; }
@@ -187,29 +170,14 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
 .play-mark { width: 25px; height: 25px; display: grid; place-items: center; border: 1px solid #eaddec; border-radius: 50%; color: var(--purple); font-size: 14px; }
 .hero-note { display: flex; align-items: center; gap: 11px; margin-top: 43px; color: #948897; font-size: 11px; }
 .note-stars { color: #e496b7; letter-spacing: 4px; font-size: 13px; }
-.hero-art { position: relative; width: min(100%, 520px); height: 520px; justify-self: end; }
-.art-glow { position: absolute; inset: 9% 4% 3% 10%; border-radius: 48% 52% 46% 54% / 45% 42% 58% 55%; background: radial-gradient(ellipse at 50% 49%, #f6b3d7 0%, #eec9f2 43%, #f5e5fb 68%, #fbf3f8 100%); transform: rotate(-8deg); }
-.art-orbit { position: absolute; z-index: 0; border: 1px solid #d9b8e6; border-radius: 50%; transform: rotate(-28deg); }
-.orbit-one { inset: 3% 3% 2% 6%; }
-.orbit-two { inset: 11% -3% 9% 12%; border-color: #f4cade; transform: rotate(24deg); }
-.character-card { position: absolute; z-index: 1; inset: 15px 25px -3px 35px; display: flex; align-items: end; justify-content: center; margin: 0; overflow: hidden; }
-.character-card img { display: block; width: min(100%, 430px); height: auto; filter: drop-shadow(0 15px 18px #51304b24); }
-.art-spark { position: absolute; z-index: 2; color: #fff; text-shadow: 0 2px 11px #d96da9; }
-.spark-one { top: 14%; left: 16%; font-size: 27px; }
-.spark-two { right: 8%; top: 27%; color: #9e63d9; font-size: 25px; }
-.floating-card { position: absolute; z-index: 3; display: flex; align-items: center; gap: 11px; padding: 12px 16px 12px 12px; border: 1px solid #fff; border-radius: 15px; background: #ffffffed; box-shadow: 0 14px 40px #4d2d5b16; backdrop-filter: blur(10px); }
-.floating-card small, .floating-card strong { display: block; }
-.floating-card small { margin-bottom: 3px; color: #9b849c; font-size: 8px; font-weight: 770; letter-spacing: 1px; }
-.floating-card strong { color: #392740; font-size: 11px; font-weight: 690; }
-.floating-icon { width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; color: #9c4fd5; background: #f1e4fb; }
-.look-card { top: 17%; right: -1%; }
-.people-card { bottom: 14%; left: -5%; }
-.people-avatars { display: flex; padding-left: 3px; }
-.people-avatars i { width: 26px; height: 26px; display: grid; place-items: center; margin-left: -3px; border: 2px solid white; border-radius: 50%; color: white; background: #d886b8; font-size: 9px; font-style: normal; font-weight: 700; }
-.people-avatars i:nth-child(2) { background: #9274ce; }
-.people-avatars i:nth-child(3) { background: #f0b76e; }
-.art-caption { position: absolute; right: 0; bottom: 1%; margin: 0; color: #8e778f; font-size: 10px; letter-spacing: .2px; }
-.art-caption span { margin-right: 8px; color: #d9559e; font-size: 9px; font-weight: 760; letter-spacing: 1px; }
+.hero-art { position: relative; width: min(100%, 520px); height: 520px; justify-self: end; isolation: isolate; }
+.portrait-backdrop { position: absolute; inset: 20px 4px 10px 29px; border-radius: 220px 220px 30px 30px; background: linear-gradient(145deg, #f4c3d9, #9b68c9); transform: rotate(3deg); }
+.portrait-frame { position: absolute; inset: 0 20px 25px 10px; overflow: hidden; margin: 0; border: 1px solid #e5cde5; border-radius: 220px 220px 28px 28px; background: #c4a5c4; box-shadow: 0 18px 45px #58345821; }
+.portrait-frame img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.portrait-label { position: absolute; bottom: 20px; left: 20px; display: grid; gap: 4px; padding: 10px 14px; border: 1px solid #ffffff45; border-radius: 12px; color: #fff; background: #26172d9c; backdrop-filter: blur(12px); }
+.portrait-label span { color: #f1c9eb; font-size: 8px; font-weight: 750; letter-spacing: 1.3px; }
+.portrait-label strong { font-size: 12px; font-weight: 650; }
+.portrait-caption { position: absolute; right: 13px; bottom: 0; margin: 0; color: #937a98; font-size: 8px; font-weight: 740; letter-spacing: 1.3px; }
 .ticker { overflow: hidden; border-top: 1px solid #f0e9f0; border-bottom: 1px solid #f0e9f0; background: #fff9fc; }
 .ticker-track { width: max-content; min-height: 60px; display: flex; align-items: center; gap: 29px; padding: 0 31px; color: #887788; font-size: 9px; font-weight: 760; letter-spacing: 2px; }
 .ticker-track b { color: #e45ca3; font-size: 13px; }
@@ -267,9 +235,6 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
   .hero { min-height: 560px; grid-template-columns: 1fr .8fr; gap: 12px; }
   .hero h1 { font-size: clamp(53px, 7.5vw, 70px); letter-spacing: -4.7px; }
   .hero-art { height: 450px; }
-  .character-card { inset: 10px 6px 0 12px; }
-  .look-card { right: -4%; }
-  .people-card { left: -1%; }
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
   .feature-card { min-height: 225px; }
   .make-inner { gap: 45px; }
@@ -293,18 +258,12 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
   .button { min-height: 45px; padding-inline: 15px; font-size: 11px; }
   .button-quiet { padding-inline: 0; }
   .hero-note { margin-top: 20px; font-size: 10px; }
-  .hero-art { width: min(100%, 430px); height: min(103vw, 405px); justify-self: center; margin-top: 18px; }
-  .art-glow { inset: 8% 5% 3% 8%; }
-  .character-card { inset: 5px 20px -5px; }
-  .character-card img { width: min(100%, 360px); }
-  .look-card { top: 14%; right: -3%; }
-  .people-card { bottom: 12%; left: -1%; }
-  .floating-card { gap: 8px; padding: 9px 11px 9px 9px; border-radius: 13px; }
-  .floating-card small { font-size: 7px; }
-  .floating-card strong { font-size: 9px; }
-  .floating-icon { width: 27px; height: 27px; }
-  .people-avatars i { width: 23px; height: 23px; font-size: 8px; }
-  .art-caption { right: 2%; bottom: -1%; font-size: 9px; }
+  .hero-art { width: min(100%, 430px); height: min(105vw, 425px); justify-self: center; margin-top: 22px; }
+  .portrait-frame { inset: 0 15px 23px 5px; border-radius: 48% 48% 22px 22px; }
+  .portrait-backdrop { inset: 15px 2px 10px 19px; border-radius: 48% 48% 24px 24px; }
+  .portrait-label { bottom: 13px; left: 13px; padding: 8px 10px; }
+  .portrait-label span, .portrait-caption { font-size: 7px; }
+  .portrait-label strong { font-size: 10px; }
   .ticker-track { min-height: 49px; gap: 21px; padding-inline: 20px; font-size: 8px; }
   .discover { padding-top: 72px; padding-bottom: 78px; }
   .section-heading { display: block; margin-bottom: 24px; }
@@ -344,7 +303,6 @@ const contactEmail = 'tanyunxiu19631011@icloud.com'
   .feature-card h3 { font-size: 13px; }
   .feature-card p { font-size: 9px; }
   .feature-number { font-size: 6px; }
-  .people-card { left: -4%; }
 }
 
 @media (prefers-reduced-motion: reduce) {

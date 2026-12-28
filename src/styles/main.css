@@ -24,7 +24,7 @@ html.dark {
 .legal-topbar, .legal-main { width: min(100%, 1120px); margin-inline: auto; }
 .legal-topbar { min-height: 79px; display: flex; align-items: center; gap: 30px; border-bottom: 1px solid #eee7f0; }
 .legal-brand { display: inline-flex; align-items: center; gap: 9px; color: var(--legal-ink); font-size: 20px; font-weight: 760; letter-spacing: -1px; text-decoration: none; }
-.legal-brand-mark { width: 31px; height: 31px; display: grid; place-items: center; border-radius: 10px; color: #fff; background: linear-gradient(140deg, #ed58a5, #8b53e8); font-size: 20px; }
+.legal-brand-mark { width: 31px; height: 31px; display: block; border-radius: 10px; }
 .legal-topbar nav { display: flex; align-items: center; gap: 7px; margin-left: auto; }
 .legal-topbar nav a { padding: 9px 13px; border-radius: 999px; color: #786d7c; font-size: 11px; font-weight: 640; text-decoration: none; transition: background .2s ease, color .2s ease; }
 .legal-topbar nav a:hover, .legal-topbar nav a.is-current { color: #6f3db5; background: #f1e8f8; }
@@ -65,7 +65,7 @@ html.dark {
   .legal-page { padding-inline: 20px; }
   .legal-topbar { min-height: 68px; gap: 10px; }
   .legal-brand { gap: 7px; font-size: 18px; }
-  .legal-brand-mark { width: 28px; height: 28px; border-radius: 9px; font-size: 18px; }
+  .legal-brand-mark { width: 28px; height: 28px; border-radius: 9px; }
   .legal-topbar nav { gap: 1px; }
   .legal-topbar nav a { padding: 8px 9px; font-size: 9px; }
   .legal-home-link { font-size: 0; }
