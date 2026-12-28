@@ -2,11 +2,30 @@
 defineOptions({
   name: 'IndexPage',
 })
+
+onMounted(() => {
+  document.title = 'Privacy Policy | NovaGo'
+})
 const appName = 'NovaGo'
 </script>
 
 <template>
-  <div class="protocol">
+  <div class="legal-page legal-page--privacy">
+    <header class="site-header site-header--legal">
+      <RouterLink class="brand-lockup" to="/" aria-label="NovaGo home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 24V8l16 16V8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 16l5-5" stroke="#D889FF" stroke-width="3" stroke-linecap="round" /></svg></span>
+        <span class="brand-name">NovaGo</span>
+      </RouterLink>
+      <nav class="legal-nav" aria-label="Legal pages">
+        <RouterLink class="is-active" to="/privacy">Privacy policy</RouterLink>
+        <RouterLink to="/users">User agreement</RouterLink>
+      </nav>
+      <RouterLink class="back-home" to="/">Back to home <span aria-hidden="true">↗</span></RouterLink>
+    </header>
+    <main class="legal-main">
+      <div class="legal-kicker"><span>LEGAL</span><span>01 / 02</span></div>
+      <article class="legal-sheet">
+        <div class="protocol">
     <div class="bt" style="text-align: center">
       {{ appName }}'s Privacy Policy
     </div>
@@ -416,20 +435,12 @@ const appName = 'NovaGo'
     If you have any questions about our Privacy Policy or any privacy-related
     matters, please contact us via email at 【{{ appName }}@{{ appName }}.site】.
     <br><br>
+        </div>
+      </article>
+      <footer class="legal-footer">
+        <RouterLink to="/">NovaGo</RouterLink>
+        <span>Questions about privacy? Use the contact information in this policy.</span>
+      </footer>
+    </main>
   </div>
 </template>
-
-<style scoped>
-  .protocol {
-    font-size: 14px;
-    margin-bottom: 14px;
-    color: #666;
-    margin-left:6px;
-    margin-right:6px;
-  }
-  .bt {
-    font-size: 20px;
-    margin: 6px 0px;
-    color: #7f1146;
-  }
-</style>

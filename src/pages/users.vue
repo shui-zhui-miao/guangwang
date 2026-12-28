@@ -2,11 +2,30 @@
 defineOptions({
   name: 'IndexPage',
 })
+
+onMounted(() => {
+  document.title = 'User Agreement | NovaGo'
+})
 const appName = 'NovaGo'
 </script>
 
 <template>
-  <div class="agreement">
+  <div class="legal-page legal-page--agreement">
+    <header class="site-header site-header--legal">
+      <RouterLink class="brand-lockup" to="/" aria-label="NovaGo home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 24V8l16 16V8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 16l5-5" stroke="#D889FF" stroke-width="3" stroke-linecap="round" /></svg></span>
+        <span class="brand-name">NovaGo</span>
+      </RouterLink>
+      <nav class="legal-nav" aria-label="Legal pages">
+        <RouterLink to="/privacy">Privacy policy</RouterLink>
+        <RouterLink class="is-active" to="/users">User agreement</RouterLink>
+      </nav>
+      <RouterLink class="back-home" to="/">Back to home <span aria-hidden="true">↗</span></RouterLink>
+    </header>
+    <main class="legal-main">
+      <div class="legal-kicker"><span>LEGAL</span><span>02 / 02</span></div>
+      <article class="legal-sheet">
+        <div class="agreement">
     <div class="T_title" style="text-align: center">
       {{ appName }} User Agreement
     </div>
@@ -514,29 +533,12 @@ const appName = 'NovaGo'
       substantially effectuate the commercial purpose of the original provision.
       <br><br>
     </div>
+        </div>
+      </article>
+      <footer class="legal-footer">
+        <RouterLink to="/">NovaGo</RouterLink>
+        <span>Read the privacy policy alongside this agreement.</span>
+      </footer>
+    </main>
   </div>
 </template>
-
-<style  scoped>
-  .agreement {
-    padding: 0px 25px;
-  }
-  .T_title {
-    font-size: 18px;
-    font-weight: 600;
-    margin: 1rem 0px;
-    color: #666666;
-  }
-  .T_content {
-    font-size: 14px;
-    margin-bottom: 12px;
-    color: #666;
-  }
-  .title_content {
-    font-size: 12px;
-    margin-bottom: 12px;
-    color: #666;
-    margin-left: 12px;
-    margin-right:12px;
-  }
-</style>

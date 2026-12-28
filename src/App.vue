@@ -1,5 +1,5 @@
 <template>
-  <main font-sans text="text-12 gray-700 dark:gray-200">
+  <div class="app-root">
     <RouterView />
-  </main>
+  </div>
 </template>

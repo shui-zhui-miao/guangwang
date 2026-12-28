@@ -3,23 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0c0a10">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <title>NovaGo</title>
-  <meta name="description" content="Opinionated Vite Starter Template">
+  <title>NovaGo — Bring the story back</title>
+  <meta name="description" content="Keep the moments, routes and travel ideas that move you. Discover NovaGo, a place for travel stories and your next trip.">
 </head>
-<body class="font-sans dark:text-white dark:bg-hex-121212">
+<body>
   <div id="app"></div>
-  <noscript>
-    <div>Please enable JavaScript to use this application.</div>
-  </noscript>
-  <script>
-    (function () {
-      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
-      const setting = localStorage.getItem('color-schema') || 'auto'
-      if (setting === 'dark' || (prefersDark && setting !== 'light'))
-        document.documentElement.classList.toggle('dark', true)
-    })()
-  </script>
+  <noscript><div>Please enable JavaScript to use NovaGo.</div></noscript>
   <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
