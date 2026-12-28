@@ -1,23 +1,50 @@
-<script setup lang="ts" generic="T extends any, O extends any">
-defineOptions({
-  name: 'IndexPage',
-})
-const appName = 'Tangi'
+<script setup lang="ts">
+defineOptions({ name: 'AgreementPage' })
+
+const sections = [
+  { id: 'account', label: 'Account' },
+  { id: 'service-scope', label: 'Service scope' },
+  { id: 'information-protection', label: 'User information' },
+  { id: 'content-rules', label: 'Content rules' },
+  { id: 'third-party-services', label: 'Third-party services' },
+  { id: 'membership', label: 'Membership' },
+  { id: 'subscriptions', label: 'Subscriptions' },
+  { id: 'data-storage', label: 'Data storage' },
+  { id: 'risk', label: 'Risk' },
+  { id: 'intellectual-property', label: 'Intellectual property' },
+  { id: 'liability', label: 'Liability' },
+  { id: 'force-majeure', label: 'Force majeure' },
+  { id: 'miscellaneous', label: 'Miscellaneous' },
+]
 </script>
 
 <template>
-  <div class="agreement">
-    <div class="T_title" style="text-align: center">
-      {{ appName }} User Agreement
-    </div>
-    <div class="T_content">
-      We hereby advise you to carefully read and understand this User Agreement (hereinafter referred to as “Agreement”)before registering.
+  <div class="legal-page">
+    <header class="legal-topbar">
+      <a class="legal-brand" href="/" aria-label="Fulgo home"><span class="legal-brand-mark" aria-hidden="true">✳</span><span>Fulgo</span></a>
+      <nav aria-label="Legal documents"><a href="/privacy">Privacy</a><a class="is-current" href="/users" aria-current="page">User agreement</a></nav>
+      <a class="legal-home-link" href="/">Back to Fulgo <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="legal-main">
+      <section class="legal-intro" aria-labelledby="legal-title">
+        <div><p class="legal-eyebrow">FULGO <span>/</span> LEGAL</p><h1 id="legal-title">User <em>agreement.</em></h1></div>
+        <p class="legal-summary">The terms that apply when you create an account and use Fulgo’s services.</p>
+      </section>
+      <div class="legal-layout">
+        <aside class="legal-contents" aria-label="User agreement sections">
+          <p>ON THIS PAGE</p>
+          <nav><a v-for="section in sections" :key="section.id" :href="`#${section.id}`">{{ section.label }}</a></nav>
+          <a class="legal-switch" href="/privacy"><small>RELATED DOCUMENT</small><strong>Privacy policy</strong><span aria-hidden="true">↗</span></a>
+        </aside>
+        <article class="legal-paper"><div class="agreement legal-copy">
+<div class="T_content">
+      We hereby advise you to carefully read and understand this User Agreement (hereinafter referred to as “Agreement”)before registering.<br><br>
 
-      In order to clarify rights and obligations of all parties,and protect the legitimate rights and interests of all parties,this Agreement is specially formulated.the contents highlighted in bold underline in this Agreement are specially reminded of your attention.Please ensure that you fully understand this Agreement.You are not authorized to register ,log in or use our services or software(hereinafter referred to as services, software)unless you accept all the Agreement.Your registration,login,usage,etc.will bu deemed as acceptance of this Agreement and you agree to be bound by the Agreement.
+      In order to clarify rights and obligations of all parties,and protect the legitimate rights and interests of all parties,this Agreement is specially formulated.the contents highlighted in bold underline in this Agreement are specially reminded of your attention.Please ensure that you fully understand this Agreement.You are not authorized to register ,log in or use our services or software(hereinafter referred to as services, software)unless you accept all the Agreement.Your registration,login,usage,etc.will bu deemed as acceptance of this Agreement and you agree to be bound by the Agreement.<br><br>
 
       We reserve the right,at our discretion, to change,modify,add,or remove portions of the Agreement,sup;ementary Agreement,Privacy Policy,regulative provisions or feature terms at any time by posting the amended version on our software or within the services without prior noice.If you do not agree to these terms or any future amended version,then you must not access,use our services.Otherwise,your access,use of our services shall be deemed to agree any future updated version of them.
     </div>
-    <div class="T_title">
+    <div class="T_title" id="account">
       1.Account
     </div>
     <div class="T_content">
@@ -54,7 +81,7 @@ const appName = 'Tangi'
       and user name at any time at our sole discretion.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="service-scope">
       2.Service Scope
     </div>
     <div class="T_content">
@@ -70,7 +97,7 @@ const appName = 'Tangi'
       your mobile phone information.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="information-protection">
       3. User information protection
     </div>
     <div class="T_content">
@@ -86,7 +113,7 @@ const appName = 'Tangi'
       parties.For more details,please read our “Privacy pOlicy”carefully.
     </div>
 
-    <div class="T_title">
+    <div class="T_title" id="content-rules">
       4. Content Requirements and Usage Rules
     </div>
     <div class="T_content">
@@ -201,7 +228,7 @@ const appName = 'Tangi'
       accordance with this agreement.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="third-party-services">
       5.Third Party Products and Services
     </div>
     <div class="T_content">
@@ -220,7 +247,7 @@ const appName = 'Tangi'
       responsible or liable for losses incurred by you arising from services,
       products, behavior of third party.
     </div>
-    <div class="T_title">
+    <div class="T_title" id="membership">
       6.Membership
     </div>
     <div class="T_content">
@@ -244,7 +271,7 @@ const appName = 'Tangi'
       effectively exercised.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="subscriptions">
       7. Subscriptions and Virtual Currency
     </div>
     <div class="T_content">
@@ -298,7 +325,7 @@ const appName = 'Tangi'
       wireless service bill or deducted from your prepaid balance.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="data-storage">
       8. Data Storage
     </div>
     <div class="T_content">
@@ -319,7 +346,7 @@ const appName = 'Tangi'
       system.You are responsible for this risk.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="risk">
       9.Risk
     </div>
     <div class="T_content">
@@ -341,7 +368,7 @@ const appName = 'Tangi'
       sole discretion according to various factors without prior notice.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="intellectual-property">
       10. Intellectual Property
     </div>
     <div class="T_content">
@@ -380,7 +407,7 @@ const appName = 'Tangi'
       by us, editing the above information, and authorize third party to use,
       edit,disseminate.
     </div>
-    <div class="T_title">
+    <div class="T_title" id="liability">
       11. Liability
     </div>
     <div class="T_content">
@@ -411,7 +438,7 @@ const appName = 'Tangi'
       separately or collectively.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="force-majeure">
       12.Force Majeure And Other Disclaimers
     </div>
     <div class="T_content">
@@ -485,7 +512,7 @@ const appName = 'Tangi'
       risks or losses, and you must bear all responsibility.
       <br><br>
     </div>
-    <div class="T_title">
+    <div class="T_title" id="miscellaneous">
       13.Miscellaneous
     </div>
     <div class="T_content">
@@ -514,29 +541,14 @@ const appName = 'Tangi'
       substantially effectuate the commercial purpose of the original provision.
       <br><br>
     </div>
+
+        </div></article>
+      </div>
+      <footer class="legal-footer">
+        <a class="legal-footer-brand" href="/">Fulgo <span>· cosplay, your way</span></a>
+        <a href="/privacy">Read the privacy policy</a>
+        <nav aria-label="Legal documents"><a href="/privacy">Privacy policy</a><a href="/users" aria-current="page">User agreement</a></nav>
+      </footer>
+    </main>
   </div>
 </template>
-
-<style  scoped>
-  .agreement {
-    padding: 0px 25px;
-  }
-  .T_title {
-    font-size: 18px;
-    font-weight: 600;
-    margin: 1rem 0px;
-    color: #666666;
-  }
-  .T_content {
-    font-size: 14px;
-    margin-bottom: 12px;
-    color: #666;
-  }
-  .title_content {
-    font-size: 12px;
-    margin-bottom: 12px;
-    color: #666;
-    margin-left: 12px;
-    margin-right:12px;
-  }
-</style>

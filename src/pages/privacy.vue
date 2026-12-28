@@ -1,23 +1,48 @@
-<script setup lang="ts" generic="T extends any, O extends any">
-defineOptions({
-  name: 'IndexPage',
-})
-const appName = 'Tangi'
+<script setup lang="ts">
+defineOptions({ name: 'PrivacyPage' })
+
+const appName = 'Fulgo'
+const contactEmail = 'tanyunxiu19631011@icloud.com'
+const sections = [
+  { id: 'policy-scope', label: 'Policy scope' },
+  { id: 'sensitive-information', label: 'Sensitive information' },
+  { id: 'information-use', label: 'How we use information' },
+  { id: 'access-information', label: 'Access your information' },
+  { id: 'data-deletion', label: 'Data access & deletion' },
+  { id: 'security', label: 'Security' },
+  { id: 'age', label: 'Age' },
+  { id: 'policy-changes', label: 'Policy changes' },
+  { id: 'contact', label: 'Contact' },
+]
 </script>
 
 <template>
-  <div class="protocol">
-    <div class="bt" style="text-align: center">
-      {{ appName }}'s Privacy Policy
-    </div>
-    The use of {{ appName }} through mobile applications may involve collection and use
+  <div class="legal-page">
+    <header class="legal-topbar">
+      <a class="legal-brand" href="/" aria-label="Fulgo home"><span class="legal-brand-mark" aria-hidden="true">✳</span><span>Fulgo</span></a>
+      <nav aria-label="Legal documents"><a class="is-current" href="/privacy" aria-current="page">Privacy</a><a href="/users">User agreement</a></nav>
+      <a class="legal-home-link" href="/">Back to Fulgo <span aria-hidden="true">↗</span></a>
+    </header>
+    <main class="legal-main">
+      <section class="legal-intro" aria-labelledby="legal-title">
+        <div><p class="legal-eyebrow">FULGO <span>/</span> LEGAL</p><h1 id="legal-title">Privacy <em>policy.</em></h1></div>
+        <p class="legal-summary">A reference for how account information, shared content, and privacy choices are addressed across Fulgo.</p>
+      </section>
+      <div class="legal-layout">
+        <aside class="legal-contents" aria-label="Privacy policy sections">
+          <p>ON THIS PAGE</p>
+          <nav><a v-for="section in sections" :key="section.id" :href="`#${section.id}`">{{ section.label }}</a></nav>
+          <a class="legal-switch" href="/users"><small>RELATED DOCUMENT</small><strong>User agreement</strong><span aria-hidden="true">↗</span></a>
+        </aside>
+        <article class="legal-paper"><div class="protocol legal-copy">
+The use of {{ appName }} through mobile applications may involve collection and use
     of your information. This Privacy Policy explains and informs you how your
     information is collected, used and disclosed by {{ appName }} with respect to your
     access and use of our services through our mobile applications. It is
     important for you to understand this Privacy Policy and how you may protect
     your information, so please read this Privacy Policy carefully.
     <br>
-    <div class="bt">
+    <div class="bt" id="policy-scope">
       1. Application Scope of this Privacy Policy
     </div>
     1.1By using {{ appName }}, you agree that we may access, collect, use and share your
@@ -141,7 +166,7 @@ const appName = 'Tangi'
     calculate the percentage of users who visit a particular site feature, or to
     calculate the number of AD displays placed or clicked.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="sensitive-information">
       2.Special Note about Sensitive Personal Information
     </div>
     To provide certain features (e.g. online video calling), we must access your
@@ -165,7 +190,7 @@ const appName = 'Tangi'
     years old to access our platform, and will not knowingly collect the
     personal information of users under 18 years old.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="information-use">
       3.How We Use the Information We Collect
     </div>
     We use or may disclose your personal information only in the following
@@ -313,7 +338,7 @@ const appName = 'Tangi'
     (ii) subject to any other instructions we give them, including any
     appropriate confidentiality and security measures that we implement.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="access-information">
       4.How to Access Your Information
     </div>
     You can access and modify the information you provided to us through your
@@ -352,7 +377,7 @@ const appName = 'Tangi'
     including deleting these personal information improperly collected or used
     by us.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="data-deletion">
       5. Data access and deletion
     </div>
     You always have control over what information you choose to share with us on
@@ -369,7 +394,7 @@ const appName = 'Tangi'
     messages or identity theft. {{ appName }} is not responsible for any use or misuse
     of your information resulting from the disclosure of your information
     <br><br>
-    <div class="bt">
+    <div class="bt" id="security">
       6. Security
     </div>
     Protecting user privacy and personal information is a top priority at {{ appName }},
@@ -380,7 +405,7 @@ const appName = 'Tangi'
     to provide, operate and develop it.Maintenance, support can be political
     into the service.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="age">
       7. Age
     </div>
     This service is not targeted at children under the age of eighteen (18) and
@@ -393,7 +418,7 @@ const appName = 'Tangi'
     before collecting any personally identifiable information from children
     under 18 years of age.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="policy-changes">
       8. Change notification
     </div>
     We reserve the right to change this Privacy Policy at our sole discretion.
@@ -410,26 +435,20 @@ const appName = 'Tangi'
     website means that you accept the revised Privacy Policy. If you do not
     agree to the terms of the Privacy Policy, you should not use the Service.
     <br><br>
-    <div class="bt">
+    <div class="bt" id="contact">
       9. Contacting Us
     </div>
     If you have any questions about our Privacy Policy or any privacy-related
-    matters, please contact us via email at 【{{ appName }}@{{ appName }}.site】.
+    matters, please contact us via email at {{ contactEmail }}.
     <br><br>
+
+        </div></article>
+      </div>
+      <footer class="legal-footer">
+        <a class="legal-footer-brand" href="/">Fulgo <span>· cosplay, your way</span></a>
+        <a :href="`mailto:${contactEmail}`">{{ contactEmail }}</a>
+        <nav aria-label="Legal documents"><a href="/privacy" aria-current="page">Privacy policy</a><a href="/users">User agreement</a></nav>
+      </footer>
+    </main>
   </div>
 </template>
-
-<style scoped>
-  .protocol {
-    font-size: 14px;
-    margin-bottom: 14px;
-    color: #666;
-    margin-left:6px;
-    margin-right:6px;
-  }
-  .bt {
-    font-size: 20px;
-    margin: 6px 0px;
-    color: #7f1146;
-  }
-</style>
