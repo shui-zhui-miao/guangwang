@@ -13,13 +13,10 @@ const appName = 'NovaGo'
   <div class="legal-page legal-page--agreement">
     <header class="site-header site-header--legal">
       <RouterLink class="brand-lockup" to="/" aria-label="NovaGo home">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 24V8l16 16V8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 16l5-5" stroke="#D889FF" stroke-width="3" stroke-linecap="round" /></svg></span>
+        <span class="brand-mark" aria-hidden="true"><img src="/novago-icon.png" alt="" /></span>
         <span class="brand-name">NovaGo</span>
       </RouterLink>
-      <nav class="legal-nav" aria-label="Legal pages">
-        <RouterLink to="/privacy">Privacy policy</RouterLink>
-        <RouterLink class="is-active" to="/users">User agreement</RouterLink>
-      </nav>
+      <span class="legal-page-label">User agreement</span>
       <RouterLink class="back-home" to="/">Back to home <span aria-hidden="true">↗</span></RouterLink>
     </header>
     <main class="legal-main">
@@ -537,7 +534,7 @@ const appName = 'NovaGo'
       </article>
       <footer class="legal-footer">
         <RouterLink to="/">NovaGo</RouterLink>
-        <span>Read the privacy policy alongside this agreement.</span>
+        <span>End of user agreement.</span>
       </footer>
     </main>
   </div>

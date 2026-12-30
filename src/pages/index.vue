@@ -12,12 +12,7 @@ const contactEmail = 'wa68294618@icloud.com'
   <div class="landing-page">
     <header class="site-header">
       <RouterLink class="brand-lockup" to="/" aria-label="NovaGo home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none">
-            <path d="M8 24V8l16 16V8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
-            <path d="M16 16l5-5" stroke="#D889FF" stroke-width="3" stroke-linecap="round" />
-          </svg>
-        </span>
+        <span class="brand-mark" aria-hidden="true"><img src="/novago-icon.png" alt="" /></span>
         <span class="brand-name">NovaGo</span>
       </RouterLink>
 
@@ -187,7 +182,7 @@ const contactEmail = 'wa68294618@icloud.com'
 
     <footer class="site-footer">
       <RouterLink class="brand-lockup footer-brand" to="/">
-        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M8 24V8l16 16V8" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" /><path d="M16 16l5-5" stroke="#D889FF" stroke-width="3" stroke-linecap="round" /></svg></span>
+        <span class="brand-mark" aria-hidden="true"><img src="/novago-icon.png" alt="" /></span>
         <span class="brand-name">NovaGo</span>
       </RouterLink>
       <p>Keep the moments that move you.</p>
