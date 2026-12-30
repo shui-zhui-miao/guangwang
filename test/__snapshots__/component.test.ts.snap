@@ -1,3 +1,9 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`TheCounter.vue > should render 1`] = `"<div>10 <button class=\\"inc\\"> + </button><button class=\\"dec\\"> - </button></div>"`;
+exports[`Comhe homepage > links to the feature overview and FAQ on this page 1`] = `
+[
+  "AI Coaching",
+  "Workout Feed",
+  "Community",
+]
+`;
