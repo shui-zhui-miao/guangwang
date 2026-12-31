@@ -1,3 +1,12 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`TheCounter.vue > should render 1`] = `"<div>10 <button class=\\"inc\\"> + </button><button class=\\"dec\\"> - </button></div>"`;
+exports[`Vilog homepage > links to the sections, support email and legal pages 1`] = `
+[
+  "#home",
+  "#features",
+  "#faq",
+  "mailto:fengmingxi1969123@icloud.com",
+  "/privacy",
+  "/users",
+]
+`;

@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <style>
-    path { fill: #222; }
-    @media (prefers-color-scheme: dark) {
-      path { fill: #ffffff; }
-    }
-  </style>
-  <path d="M27.562 26L17.17 8.928l2.366-3.888L17.828 4L16 7.005L14.17 4l-1.708 1.04l2.366 3.888L4.438 26H2v2h28v-2zM16 10.85L25.22 26H17v-8h-2v8H6.78z" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="sun" x1=".25" x2=".7" y2="1">
+      <stop stop-color="#ffb239"/>
+      <stop offset="1" stop-color="#ff5c35"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#sun)"/>
+  <path fill="white" d="M23 39c-9-2-14-11-10-21l4 4c-1-5 3-11 9-14 0 6 6 7 6 13l3-4c5 11 1 19-7 22 3-6-1-8-3-12-1 4-6 6-2 12Z"/>
 </svg>
