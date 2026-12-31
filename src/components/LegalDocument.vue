@@ -37,10 +37,6 @@ function closeContents() {
   toggle.value?.focus({ preventScroll: true })
 }
 
-function printDocument() {
-  window.print()
-}
-
 onMounted(async () => {
   document.title = `${props.title} · Vilog`
   sections.value = Array.from(article.value?.querySelectorAll<HTMLElement>('h2[id]') ?? [])
@@ -69,12 +65,6 @@ onClickOutside(contents, () => {
           <img src="/favicon.svg" width="40" height="40" alt="">
           Vilog
         </div>
-        <button class="print" type="button" @click="printDocument">
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M6 8V3h12v5M6 17H3V9a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v8h-3M6 14h12v7H6zM17 11h1" />
-          </svg>
-          Print
-        </button>
         <h1>
           {{ title }}
           <svg viewBox="0 0 220 14" aria-hidden="true">
@@ -142,20 +132,10 @@ header { background: radial-gradient(ellipse 52% 135% at 78% 90%, #ffe0c5, trans
 .brand, button, footer a { display: flex; align-items: center; }
 .banner {
   position: relative;
-  display: grid;
-  grid-template-columns: 1fr auto;
   padding-block: 32px 66px;
 }
 
 .brand { gap: 9px; font-size: 34px; font-weight: 850; line-height: 1.2; letter-spacing: -.065em; }
-.print {
-  gap: 9px;
-  padding: 8px 20px;
-  border-radius: 99px;
-  border: 1.5px solid currentColor;
-  font-size: 15px;
-  font-weight: 650;
-}
 
 svg {
   width: 19px;
@@ -167,8 +147,7 @@ svg {
 }
 
 h1 {
-  grid-column: 1 / -1;
-  justify-self: start;
+  width: fit-content;
   margin: 52px 0 0;
   position: relative;
   font-size: clamp(50px, 5.15vw, 74px);
@@ -242,7 +221,6 @@ footer a { width: fit-content; gap: 8px; font-size: 16px; font-weight: 700; colo
 
 @media (hover: hover) {
   a:hover { color: #ac3d13; }
-  .print:hover { background: var(--ink); border-color: var(--ink); color: white; }
 }
 
 @media (max-width: 1060px) {
@@ -259,7 +237,6 @@ footer a { width: fit-content; gap: 8px; font-size: 16px; font-weight: 700; colo
   .brand img { width: 34px; }
   h1 { margin-top: 38px; font-size: clamp(27px, 7.9vw, 50px); }
   .drawing { right: 0; bottom: 18px; width: min(26%, 135px); }
-  .print { display: none; }
   .reading { display: block; padding-block: 0 38px; }
   nav { top: 0; background: #fff; margin-bottom: 26px; z-index: 1; }
   .contents-heading { border-bottom: 1px solid var(--line); }
@@ -292,7 +269,7 @@ footer a { width: fit-content; gap: 8px; font-size: 16px; font-weight: 700; colo
   article :deep(h2) { margin: 32px 0 18px; padding-top: 26px; scroll-margin-top: 68px; }
 }
 @media print {
-  nav, .print, .drawing, footer { display: none; }
+  nav, .drawing, footer { display: none; }
   .frame { width: 100%; }
   .banner, .reading { display: block; padding-block: 0; }
   h1 { font-size: 30pt; margin: 16pt 0 24pt; }
