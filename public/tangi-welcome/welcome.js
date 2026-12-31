@@ -15,10 +15,10 @@ startButton.addEventListener('click', () => {
   if (window.self !== window.top)
     return
 
-  const directBridge = window.tangi
+  const directBridge = window.vilog
   const bridge = typeof directBridge?.postMessage === 'function'
     ? directBridge
-    : window.webkit?.messageHandlers?.tangi
+    : window.webkit?.messageHandlers?.vilog
 
   if (typeof bridge?.postMessage === 'function')
     bridge.postMessage('start')
